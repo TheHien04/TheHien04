@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="82" viewBox="0 0 430 82" role="img" aria-labelledby="title desc">
+  <title id="title">Analytics and BI concept icons</title>
+  <desc id="desc">Square tiles for SQL, Alteryx, Apache Superset, DAX, and Power Query.</desc>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(4 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><text x="36" y="35" font-size="18" font-weight="700" fill="#65C7F7">SQL</text><text x="36" y="55" font-size="7" letter-spacing=".5" fill="#D7DDED">QUERY</text></g>
+    <g transform="translate(90 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><text x="36" y="35" font-size="20" font-weight="700" fill="#FF7A45">AX</text><text x="36" y="55" font-size="7" letter-spacing=".4" fill="#D7DDED">ALTERYX</text></g>
+    <g transform="translate(176 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><text x="36" y="35" font-size="18" font-weight="700" fill="#26B4CC">AS</text><text x="36" y="55" font-size="7" letter-spacing=".3" fill="#D7DDED">SUPERSET</text></g>
+    <g transform="translate(262 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><text x="36" y="35" font-size="17" font-weight="700" fill="#F2C811">DAX</text><text x="36" y="55" font-size="7" letter-spacing=".4" fill="#D7DDED">EXPRESSIONS</text></g>
+    <g transform="translate(348 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><text x="36" y="35" font-size="17" font-weight="700" fill="#A88AF5">PQ</text><text x="36" y="55" font-size="7" letter-spacing=".2" fill="#D7DDED">POWER QUERY</text></g>
+  </g>
+</svg>
