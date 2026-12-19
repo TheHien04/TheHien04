@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="82" viewBox="0 0 344 82" role="img" aria-labelledby="title desc">
+  <title id="title">Developer and database app icons</title>
+  <desc id="desc">Square dark icon tiles for Jupyter Notebook, Google Colab, DBeaver, and SQL Server Management Studio.</desc>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(4 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><circle cx="36" cy="27" r="12" fill="none" stroke="#F37726" stroke-width="4"/><circle cx="22" cy="20" r="2.5" fill="#F37726"/><circle cx="50" cy="35" r="2.5" fill="#F37726"/><circle cx="24" cy="39" r="2" fill="#F37726"/><text x="36" y="63" font-size="7.5" font-weight="700" letter-spacing=".2" fill="#D7DDED">JUPYTER</text></g>
+    <g transform="translate(90 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M21 27c0-8 10-12 15-5 5-7 15-3 15 5l-15 17z" fill="#F9AB00"/><path d="M21 27l15 17 15-17" fill="none" stroke="#4285F4" stroke-width="4"/><text x="36" y="63" font-size="7" font-weight="700" letter-spacing=".2" fill="#D7DDED">COLAB</text></g>
+    <g transform="translate(176 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M22 37l10-14 8 7 10 14-8 4-8-8-7 8-8-4z" fill="#55B7A8"/><circle cx="31" cy="31" r="3" fill="#D7DDED"/><circle cx="42" cy="39" r="3" fill="#D7DDED"/><text x="36" y="63" font-size="8" font-weight="700" letter-spacing=".2" fill="#D7DDED">DBEAVER</text></g>
+    <g transform="translate(262 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><ellipse cx="36" cy="24" rx="14" ry="6" fill="none" stroke="#A88AF5" stroke-width="3"/><path d="M22 24v16c0 4 6 7 14 7s14-3 14-7V24M22 32c0 4 6 7 14 7s14-3 14-7" fill="none" stroke="#A88AF5" stroke-width="3"/><text x="36" y="63" font-size="7" font-weight="700" letter-spacing=".2" fill="#D7DDED">SQL SERVER</text></g>
+  </g>
+</svg>
