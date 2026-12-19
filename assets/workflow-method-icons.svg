@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="158" viewBox="0 0 480 158" role="img" aria-labelledby="title desc">
+  <title id="title">Workflow and testing method icons</title>
+  <desc id="desc">Square tiles for Agile and Scrum, Design Thinking, STLC and SDLC, functional testing, manual testing, UI and UX testing, regression testing, integration testing, cross-platform testing, test case design, and bug reporting.</desc>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(5 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="17" font-weight="700" fill="#65C7F7">A/S</text><text x="34" y="55" font-size="7" fill="#D7DDED">AGILE</text></g>
+    <g transform="translate(83 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="19" font-weight="700" fill="#FFD166">DT</text><text x="34" y="55" font-size="6.5" fill="#D7DDED">DESIGN THINK</text></g>
+    <g transform="translate(161 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="15" font-weight="700" fill="#8DD7C7">SDLC</text><text x="34" y="55" font-size="7" fill="#D7DDED">STLC</text></g>
+    <g transform="translate(239 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><path d="M34 18l14 26H20z" fill="none" stroke="#F8A36A" stroke-width="3"/><text x="34" y="55" font-size="7" fill="#D7DDED">FUNCTIONAL</text></g>
+    <g transform="translate(317 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="17" font-weight="700" fill="#A88AF5">MAN</text><text x="34" y="55" font-size="7" fill="#D7DDED">MANUAL</text></g>
+    <g transform="translate(395 5)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="16" font-weight="700" fill="#65C7F7">UI/UX</text><text x="34" y="55" font-size="7" fill="#D7DDED">TESTING</text></g>
+    <g transform="translate(44 83)"><rect width="68" height="68" rx="14" fill="#23283A"/><text x="34" y="36" font-size="21" font-weight="700" fill="#71D7B1">↻</text><text x="34" y="55" font-size="7" fill="#D7DDED">REGRESSION</text></g>
+    <g transform="translate(122 83)"><rect width="68" height="68" rx="14" fill="#23283A"/><circle cx="24" cy="29" r="6" fill="#7CB7FF"/><circle cx="44" cy="29" r="6" fill="#7CB7FF"/><path d="M29 29h10" stroke="#7CB7FF" stroke-width="3"/><text x="34" y="55" font-size="7" fill="#D7DDED">INTEGRATION</text></g>
+    <g transform="translate(200 83)"><rect width="68" height="68" rx="14" fill="#23283A"/><circle cx="26" cy="28" r="9" fill="none" stroke="#FFD166" stroke-width="3"/><circle cx="42" cy="28" r="9" fill="none" stroke="#F78FB3" stroke-width="3"/><text x="34" y="55" font-size="7" fill="#D7DDED">CROSS-PLATFORM</text></g>
+    <g transform="translate(278 83)"><rect width="68" height="68" rx="14" fill="#23283A"/><path d="M23 18h22l5 5v24H23zM28 29h16M28 36h16M28 43h10" fill="none" stroke="#8DD7C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="34" y="60" font-size="7" fill="#D7DDED">TEST CASES</text></g>
+    <g transform="translate(356 83)"><rect width="68" height="68" rx="14" fill="#23283A"/><path d="M25 44l18-18m-4-4l8 8M23 46l-3 5 5-3" fill="none" stroke="#FF7E79" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="34" y="60" font-size="7" fill="#D7DDED">BUG REPORT</text></g>
+  </g>
+</svg>
