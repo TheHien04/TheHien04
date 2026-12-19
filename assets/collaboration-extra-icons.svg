@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="344" height="82" viewBox="0 0 344 82" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="82" viewBox="0 0 688 82" role="img" aria-labelledby="title desc">
   <title id="title">Additional collaboration and design app icons</title>
-  <desc id="desc">Custom square icon tiles for Trello, Axelor CRM, Draw.io, and Enterprise Architect.</desc>
+  <desc id="desc">Custom square icon tiles for Jira, Confluence, Trello, SharePoint, Axelor CRM, Canva, Draw.io, and Enterprise Architect.</desc>
   <g font-family="Arial, sans-serif" text-anchor="middle">
     <g transform="translate(4 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><rect x="25" y="18" width="22" height="27" rx="4" fill="#2A79E8"/><text x="36" y="39" font-size="20" font-weight="700" fill="#FFFFFF">T</text><text x="36" y="62" font-size="8" font-weight="700" letter-spacing=".4" fill="#D7DDED">TRELLO</text></g>
     <g transform="translate(90 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M36 17l17 10v18L36 55 19 45V27z" fill="none" stroke="#71D7B1" stroke-width="3"/><text x="36" y="40" font-size="14" font-weight="700" fill="#71D7B1">AX</text><text x="36" y="62" font-size="7" font-weight="700" letter-spacing=".2" fill="#D7DDED">AXELOR CRM</text></g>
     <g transform="translate(176 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M23 20h10v10H23zm16 0h10v10H39zM23 36h10v10H23zm16 0h10v10H39z" fill="#F7A84A"/><text x="36" y="62" font-size="8" font-weight="700" letter-spacing=".4" fill="#D7DDED">DRAW.IO</text></g>
     <g transform="translate(262 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M22 20h28v26H22zM28 15v10m16-10v10M28 46v8m16-8v8" fill="none" stroke="#BCA4FF" stroke-width="3" stroke-linecap="round"/><text x="36" y="62" font-size="8" font-weight="700" letter-spacing=".3" fill="#D7DDED">EA</text></g>
+    <g transform="translate(348 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M24 18h20l8 10-8 10H24l-6-10z" fill="#2684FF"/><path d="M34 26h15l7 9-7 9H34l-5-9z" fill="#5E4DB2"/><text x="36" y="63" font-size="8" font-weight="700" letter-spacing=".4" fill="#D7DDED">JIRA</text></g>
+    <g transform="translate(434 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M21 25l14-8 17 10-14 8zM21 25v17l17 10V35z" fill="#2684FF"/><path d="M38 35l14-8v17L38 52z" fill="#6B9FFF"/><text x="36" y="63" font-size="7" font-weight="700" letter-spacing=".2" fill="#D7DDED">CONFLUENCE</text></g>
+    <g transform="translate(520 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><circle cx="28" cy="31" r="11" fill="#038387"/><circle cx="45" cy="25" r="8" fill="#21A366"/><rect x="32" y="23" width="23" height="23" rx="4" fill="#0A9B85"/><text x="36" y="63" font-size="6.5" font-weight="700" letter-spacing=".1" fill="#D7DDED">SHAREPOINT</text></g>
+    <g transform="translate(606 5)"><rect width="72" height="72" rx="14" fill="#23283A"/><path d="M49 25c-5-7-17-8-24-2-9 8-8 23 2 28 8 4 18 1 22-5" fill="none" stroke="#00C4CC" stroke-width="6" stroke-linecap="round"/><text x="36" y="63" font-size="8" font-weight="700" letter-spacing=".3" fill="#D7DDED">CANVA</text></g>
   </g>
 </svg>
