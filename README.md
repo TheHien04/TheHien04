@@ -18,7 +18,7 @@
 
 <h3 align="center">Data, Analytics & Cloud</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=scikitlearn,postgres,mysql,mongodb,redis,aws,azure,gcp&perline=7&theme=dark" alt="scikit-learn, PostgreSQL, MySQL, MongoDB, Redis, AWS, Azure, and Google Cloud icons" />
+  <img src="https://skillicons.dev/icons?i=scikitlearn,postgres,mysql,mongodb,redis,aws,azure,gcp&perline=8&theme=dark" alt="scikit-learn, PostgreSQL, MySQL, MongoDB, Redis, AWS, Azure, and Google Cloud icons" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/TheHien04/TheHien04/main/assets/analytics-tools-icons.svg" alt="Pandas, NumPy, Seaborn, Matplotlib, Power BI, Tableau, Looker Studio, Metabase, Plotly, and Cassandra icon tiles" />
